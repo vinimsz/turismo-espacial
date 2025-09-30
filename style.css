@@ -1,0 +1,94 @@
+html{
+    height: 500vh;
+    background-color: #fff;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.flex{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+
+header{
+    width: 100%;
+    padding: 20px 4%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: .5s;
+}
+
+header.rolagem{
+    background-color: #fff;
+}
+
+header.rolagem a{
+    color: #06afc9;
+}
+
+header.rolagem a, header.rolagem i{
+    color: #06afc9;
+}
+
+
+header i{
+    font-size: 30px;
+    color: #fff;
+}
+
+header ul{
+    list-style-type: none;
+}
+
+header ul li{
+    display: inline-block;
+    margin: 0 40px;
+}
+
+header ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.banner{
+    height: 100vh;
+    background-image: url(img/turis.png);
+    background-size: cover;
+    background-position: 100% 0;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-contato button{
+    width: 120px;
+    height: 40px;
+    border: 0;
+    background-color: #06afc9;
+    color: #fff;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-contato button:hover{
+    background-color: #06afc9; 
+    transform: scale(1.05); 
+}
+
+.banner h1{
+    font-size: 4em;
+    color: aliceblue;
+}
+
+.banner h1 span{
+    color: #06afc9;
+}
+
+
